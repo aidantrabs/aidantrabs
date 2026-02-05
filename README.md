@@ -1,10 +1,14 @@
-<pre>
-  want to be overwhelmed with info about me? check out <a href="https://aidantraboulay.dev" target="_blank">aidantraboulay.dev</a>
-  want to contact me directly to chat? reach out to me on <a href="https://linkedin.com/in/aidan-traboulay/" target="_blank">linkedin</a>
-</pre>
+### aidan traboulay
+
+software engineer. infrastructure, systems, and whatever else needs building.
 
 
+---
 
+currently mass producing technical debt and mass deleting it after.
 
+more at [aidantraboulay.dev](https://aidantraboulay.dev)
 
+---
 
+<sub>it works on my machine.</sub>
